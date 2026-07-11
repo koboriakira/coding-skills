@@ -1,0 +1,20 @@
+# Claude Code
+.claude/settings.local.json
+
+# Environment & Secrets
+.env
+.env.*
+!.env.example
+secrets/
+
+# OS
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# IDE
+.idea/
+.vscode/
+*.code-workspace
